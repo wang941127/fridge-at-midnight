@@ -1,6 +1,6 @@
 import os
 
-LINE = "At midnight I open the fridge and the leftover lasagna sits under its little spotlight, absolutely convinced this is the standing ovation it reheated itself for."
+LINE = "At midnight I open the fridge and the leftover lasagna poses under its little spotlight, absolutely convinced my sleepy stare is the standing ovation it reheated itself for."
 MAX_CHARS = 280
 
 
